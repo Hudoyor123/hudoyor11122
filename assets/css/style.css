@@ -1,0 +1,197 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;800;900&display=swap);
+header {
+  padding-top: 30px;
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+  background-color: rgb(247, 247, 247);
+}
+
+header > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.nvb-m .bottom {
+  border-top: 2px solid rgb(203, 190, 190);
+  margin: 10px;
+  padding: 10px;
+}
+.nvb-m .bottom ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 20px;
+}
+.nvb-m .top ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 0;
+}
+.nvb-m a:hover {
+  color: orange;
+}
+
+.nvb-r {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 10px;
+}
+.nvb-r select {
+  width: 67px;
+  height: 50px;
+  background-color: white;
+  border: none;
+  text-align: center;
+  font-weight: 900;
+  font-size: 16px;
+  box-shadow: 1px 1px 6px rgb(196, 191, 191);
+}
+.nvb-r .tel-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 5px;
+}
+.nvb-r .tel-child a {
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.nvb-l img {
+  width: 120px;
+  height: 100%;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.section-til {
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 1.377;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.showcase {
+  padding-top: 150px;
+  background-image: url(../../img/bckg\ img.png);
+}
+
+.showcase > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 10px;
+}
+.showcase > div .scl {
+  width: 29px;
+  height: 29px;
+  background-color: #FEAD04;
+  opacity: 0.3;
+  padding: 10px 5px 5px 5px;
+  text-align: center;
+  transform: rotate(180deg);
+}
+.showcase > div .scl:hover {
+  opacity: 1;
+}
+
+.shwcs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  transform: rotate(180deg);
+}
+.shwcs p {
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 1.377;
+  color: #000;
+  transform: rotate(90deg);
+  margin: 35px;
+}
+
+.shwcwr h1 {
+  font-weight: 900;
+  font-size: 60px;
+  line-height: 1.147;
+  text-transform: uppercase;
+  color: #fead04;
+  border-bottom: 1px solid black;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+.shwcwr p {
+  font-weight: 300;
+  font-size: 35px;
+  line-height: 1.147;
+  color: #000;
+}
+.shwcwr button {
+  width: 255px;
+  height: 50px;
+  background-color: #fead04;
+  border: none;
+  color: white;
+  margin-top: 20px;
+}
+.shwcwr button:hover {
+  box-shadow: 2px 1px 5px rgb(245, 199, 114);
+}
+
+.eq-dc .dc {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+.eq-dc .dc p {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.377;
+  color: #000;
+}
+
+.card1 {
+  width: 566px;
+  height: 252px;
+  background-color: rgb(190, 190, 242);
+}
+
+/*# sourceMappingURL=style.css.map */

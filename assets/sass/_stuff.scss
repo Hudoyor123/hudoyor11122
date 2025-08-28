@@ -1,0 +1,20 @@
+@use "./mixin.scss" as *;
+
+.eq-dc{
+    .dc{
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+p{
+font-weight: 500;
+font-size: 18px;
+line-height: 1.377;
+color: #000;
+}
+    }
+}
+.card1{
+        width: 566px;
+height: 252px;
+background-color: rgb(190, 190, 242);
+}

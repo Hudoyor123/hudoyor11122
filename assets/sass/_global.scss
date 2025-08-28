@@ -1,0 +1,31 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;800;900&display=swap);
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+.container{
+    width: 90%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+ul,ol{
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+.section-til{
+font-weight: 700;
+font-size: 50px;
+line-height: 1.377;
+text-transform: uppercase;
+color: #000;
+}

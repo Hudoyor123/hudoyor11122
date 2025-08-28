@@ -1,0 +1,58 @@
+@use "./mixin.scss" as *;
+header{
+  padding-top: 30px;
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+  background-color: rgb(247, 247, 247)
+}
+header > div {
+  @include flex(center, space-between, row, 10px);
+}
+.nvb-m {
+  .bottom {
+    border-top: 2px solid rgb(203, 190, 190);
+    margin: 10px;
+    padding: 10px;
+    ul {
+      @include flex(center, space-between, row, 20px);
+    }
+  }
+
+  .top {
+    ul {
+      @include flex(center, space-between, row, 0);
+    }
+  }
+  a:hover{
+    color:orange ;
+  }
+}
+.nvb-r {
+  @include flex(center, center, row, 10px);
+  select{
+    width: 67px;
+height: 50px;
+background-color: white;
+border: none;
+text-align: center;
+font-weight: 900;
+font-size: 16px;
+box-shadow: 1px 1px 6px rgb(196, 191, 191);
+  }
+  .tel-child {
+
+        @include flex(center, center, row, 5px);
+
+    a {
+      font-weight: 900;
+      font-size: 16px;
+    }
+  }
+}
+.nvb-l{
+ img{
+    width: 120px;
+    height: 100%;
+ }
+}

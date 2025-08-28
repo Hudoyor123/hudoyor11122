@@ -1,0 +1,62 @@
+@use "./mixin.scss" as *;
+.showcase{
+    padding-top: 150px;
+    background-image: url(../../img/bckg\ img.png)
+}
+.showcase > div{
+     @include flex(center,space-between,row,10px); 
+    .scl{
+width:29px;
+height:29px;
+background-color: #FEAD04;
+opacity: 0.3;
+padding: 10px 5px 5px 5px;
+text-align: center;
+transform: rotate(180deg);
+
+    }
+    .scl:hover{
+        opacity: 1
+    }
+}
+.shwcs{
+    @include flex(center,center,column,05px);
+    transform: rotate(180deg);
+    p{
+font-weight: 900;
+font-size: 20px;
+line-height: 1.377;
+color: #000;  
+transform: rotate(90deg);
+margin: 35px;
+    }
+}
+.shwcwr{
+    h1{
+font-weight: 900;
+font-size: 60px;
+line-height: 1.147;
+text-transform: uppercase;
+color: #fead04;
+border-bottom: 1px solid black;
+padding-bottom: 20px;
+margin-bottom: 20px;
+    }
+    p{
+font-weight: 300;
+font-size: 35px; 
+line-height: 1.147;
+color: #000;
+    }
+    button{
+        width: 255px;
+height: 50px;
+background-color: #fead04;
+border: none;
+color: white;
+margin-top: 20px;
+    }
+    button:hover{
+        box-shadow: 2px 1px 5px  rgb(245, 199, 114);
+    }
+}
